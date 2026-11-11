@@ -14,6 +14,7 @@ certifi==2026.7.22
 cffi==2.0.0
 charset-normalizer==3.4.7
 click==8.4.1
+cloudpickle==3.1.2
 comm==0.2.3
 conda==26.7.2
 conda-anaconda-telemetry==0.3.0
@@ -53,6 +54,7 @@ jaraco.functools==4.4.0
 jedi==0.20.0
 jeepney==0.7.1
 Jinja2==3.1.6
+joblib==1.6.0
 jsonpatch==1.33
 jsonpointer==3.1.1
 jupyter_client==8.10.0
@@ -105,7 +107,9 @@ requests==2.34.2
 rich==15.0.0
 ruamel.yaml==0.18.16
 ruamel.yaml.clib==0.2.14
+scikit-learn==1.9.1
 scipy==1.18.1
+seaborn==0.13.2
 SecretStorage==3.5.0
 semver==3.0.4
 setuptools==82.0.1
@@ -113,6 +117,7 @@ shellingham==1.5.4
 six==1.17.0
 stack_data==0.6.3
 statsmodels==0.15.0
+threadpoolctl==3.7.0
 tomli==2.4.0
 tomli_w==1.2.0
 tomlkit==0.13.3
